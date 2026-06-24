@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Social Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mini Social Media</h1>
+
+    <div class="profile">
+        <input type="text" id="username" placeholder="Enter Username">
+        <button onclick="saveProfile()">Save</button>
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <h2>Your Profile</h2>
+
+        <img id="profilePic"
+        src="https://via.placeholder.com/120">
+
+        <input type="file" id="uploadPic">
+
+        <h3 id="displayUser">Guest</h3>
+
+        <button onclick="toggleFollow()">Follow</button>
+
+        <p>Followers:
+            <span id="followers">0</span>
+        </p>
+
+    </div>
+
+    <div class="main-panel">
+
+        <div class="post-box">
+            <textarea id="postText"
+            placeholder="What's on your mind?"></textarea>
+
+            <button onclick="createPost()">
+                Post
+            </button>
+        </div>
+
+        <div id="posts"></div>
+
+    </div>
+
+</div>
+<div class="stories">
+
+<div class="story">Your Story</div>
+
+<div class="story">Friend 1</div>
+
+<div class="story">Friend 2</div>
+
+<div class="story">Friend 3</div>
+
+</div>
+<div class="stats">
+
+<div class="stat-box">
+<h4 id="followers">0</h4>
+<p>Followers</p>
+</div>
+
+<div class="stat-box">
+<h4 id="following">0</h4>
+<p>Following</p>
+</div>
+
+<div class="stat-box">
+<h4 id="postsCount">0</h4>
+<p>Posts</p>
+</div>
+
+</div>
+<button onclick="showNotification()">
+🔔 Notifications
+</button>
+<textarea id="bio"
+placeholder="Write your bio"></textarea>
+<div class="post">
+<h2>🔥 Trending</h2>
+
+<p>#Technology</p>
+<p>#WebDevelopment</p>
+<p>#Programming</p>
+<p>#AI</p>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
